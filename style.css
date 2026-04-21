@@ -55,7 +55,7 @@ table {
     table-layout: fixed;
     border-collapse:collapse;
     margin-top: 20px;
-    overflow: auto;
+    overflow: scroll;
 }  
   
 th, td {
